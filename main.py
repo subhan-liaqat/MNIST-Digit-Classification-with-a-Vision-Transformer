@@ -222,6 +222,8 @@ plt.ylim(90, 100)
 plt.grid(True)
 
 plt.tight_layout()
+plt.savefig("training_curves.png", dpi=150)
+print("Saved plot to training_curves.png")
 plt.show()
 
 print("Training Complete!")
